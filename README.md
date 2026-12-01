@@ -1,16 +1,19 @@
-## Hi there 👋
+# Rashik Rubab Mosaddek
 
-<!--
-**rashikm81-hue/rashikm81-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a BBA student at Sonargaon University in Dhaka, Bangladesh. I’m open to business operations, project coordination and process documentation roles.
 
-Here are some ideas to get you started:
+## Selected work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **ARISTA · Site Manager, 2021–2024.** I coordinated construction-site teams, monitored quality and kept stakeholders informed about progress.
+- **Global Citizen / GlobalEd · Campaign planning.** I outlined a Pohela Boishakh IELTS and study-abroad campaign using QR enquiries and branch-level lead tracking.
+- **RM SellerDesk · In development.** I documented a workflow for writing product listings in Bangla and English. It starts with one Facebook seller checking the price, measurements and options that buyers repeatedly ask about.
+
+## Communication and community
+
+I completed a basic news production workshop in 2013 and attended follow-up radio and television production training in Dhaka. In 2015, I earned runner-up recognition in a school debate competition and participated in a scout cycle hike.
+
+[View my achievement portfolio and four certificates (PDF)](https://github.com/rashikm81-hue/rashikm81-hue/blob/main/Rashik_Master_Achievement_Portfolio.pdf)
+
+## Current learning
+
+I’m learning Git, GitHub and Linux to document project decisions and track how my work changes over time.
