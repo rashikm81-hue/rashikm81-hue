@@ -2,6 +2,8 @@
 
 I’m a BBA student at Sonargaon University in Dhaka, Bangladesh. I’m open to business operations, project coordination and process documentation roles.
 
+[Visit my APEX business portfolio](https://rashik-mosaddek-apex-rashikm81-9272.vercel.app)
+
 ## Selected work
 
 - **ARISTA · Site Manager, 2021–2024.** I coordinated construction-site teams, monitored quality and kept stakeholders informed about progress.
