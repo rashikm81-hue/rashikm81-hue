@@ -26,3 +26,14 @@ I’m learning Git, GitHub and Linux to document project decisions and track how
 - Tested on a Linux workstation: 8 assertions passed. The 12 synthetic records include 3 intentional disagreements for human review. This is a demonstration, not client work or a production accuracy claim.
 
 Run locally with `python3 projects/catalog_label_qa.py --self-test --export sample_catalog.csv`.
+
+### Version 2: CSV audit and report generation
+
+[Source code](projects/catalog_label_qa_v2.py) — imports a catalogue CSV, identifies records needing human review, and produces a JSON summary and review queue CSV. Local processing; no API keys or dependencies beyond Python. Tested on Linux: 16 self-test checks passed using synthetic inputs. Rule-based quality checks, not a trained classifier.
+
+```bash
+python3 projects/catalog_label_qa_v2.py --export sample_catalog.csv
+python3 projects/catalog_label_qa_v2.py --self-test --input sample_catalog.csv --report-dir qa_report
+```
+
+Required CSV columns: `sku`, `title`, `label_a`, `label_b`, `status`. Use only authorized input; report directories must not already exist.
