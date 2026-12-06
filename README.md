@@ -19,3 +19,10 @@ I completed a basic news production workshop in 2013 and attended follow-up radi
 ## Current learning
 
 I’m learning Git, GitHub and Linux to document project decisions and track how my work changes over time.
+
+## Applied AI and data quality — working demonstration
+
+- [Catalogue Label Quality Assurance](projects/catalog_label_qa.py): a dependency-free Python example for detecting annotation disagreement, invalid categories and duplicate SKUs in a fictional e-commerce catalogue. Includes CSV export and self-tests.
+- Tested on a Linux workstation: 8 assertions passed. The 12 synthetic records include 3 intentional disagreements for human review. This is a demonstration, not client work or a production accuracy claim.
+
+Run locally with `python3 projects/catalog_label_qa.py --self-test --export sample_catalog.csv`.
