@@ -4,17 +4,44 @@ I’m a BBA student at Sonargaon University in Dhaka, Bangladesh. I’m open to 
 
 [Visit my APEX business portfolio](https://rashik-mosaddek-apex-rashikm81-9272.vercel.app)
 
+## Selected achievements
+
+### International delegate selections
+
+- **Istanbul International Model United Nations — selected delegate, 25 November 2022.** Organizer-issued Letter of Affirmation and registration confirmation for the planned February 2023 conference in Istanbul.
+- **Best Diplomats Türkiye — selected delegate, 24 November 2022.** Organizer-issued Letter of Acceptance for the planned February 2023 simulation conference, subject to fee-based confirmation.
+
+Selection is documented; attendance, awards and official diplomatic or United Nations affiliation are not claimed.
+
+### Google Local Guides — community contribution
+
+| Historical milestone | Result |
+| --- | --- |
+| Dhaka, 2020 | Top 15% of local contributors by points earned; 76 contributions that year |
+| January 2022 annual report | Level 5 · 703 points |
+| September 2023 | 908,166 photo views across 18 photos |
+| September 2023 | 500,000 views of an added place (Moonlight Kitchen) |
+| September 2023 | 35 reviews · 3,100 review views |
+| July 2024 | Individual review exceeded 1,000 views |
+| November 2026 | Individual photo exceeded 10,000 views |
+
+Source: dated Google Local Guides milestone and annual-report emails. These are historical snapshots and separate metrics, not unique people reached, business revenue or current totals.
+
+### Cultural heritage, communication and community
+
+- **Tamaddun Majlish (2014):** participation in the essay competition commemorating the 115th birth anniversary of National Poet Kazi Nazrul Islam.
+- **Basic News Production (2013):** workshop completion; certificate bears CTFB and UNICEF marks.
+- **National Institute of Mass Communication (2013):** participation in radio and television programme production training.
+- **Trinity School & College (2015):** runner-up in the school debate competition.
+- **Sebabratee Mukta Scout Group (2015):** participation in the group's 40th-anniversary cycle hike.
+
+Source-supported summaries; original letters and certificate photographs are retained privately for review. Issuer authentication is not claimed.
+
 ## Selected work
 
 - **ARISTA · Site Manager, 2021–2024.** I coordinated construction-site teams, monitored quality and kept stakeholders informed about progress.
 - **Global Citizen / GlobalEd · Campaign planning.** I outlined a Pohela Boishakh IELTS and study-abroad campaign using QR enquiries and branch-level lead tracking.
 - **RM SellerDesk · In development.** I documented a workflow for writing product listings in Bangla and English. It starts with one Facebook seller checking the price, measurements and options that buyers repeatedly ask about.
-
-## Communication and community
-
-I completed a basic news production workshop in 2013 and attended follow-up radio and television production training in Dhaka. In 2015, I earned runner-up recognition in a school debate competition and participated in a scout cycle hike.
-
-[View my achievement portfolio and four certificates (PDF)](https://github.com/rashikm81-hue/rashikm81-hue/blob/main/Rashik_Master_Achievement_Portfolio.pdf)
 
 ## Current learning
 
