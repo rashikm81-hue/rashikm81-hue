@@ -1,0 +1,74 @@
+{
+  "seed": 20261210,
+  "scenarios": 12,
+  "base_cases": 480,
+  "orders_per_case": 3,
+  "summary": {
+    "latest": {
+      "correct": 480,
+      "total": 1440,
+      "unsafe_returns": 600,
+      "wrong_values": 360,
+      "false_abstentions": 0,
+      "order_unstable": 40,
+      "by_case": {
+        "future_update": 0,
+        "future_revoke": 120,
+        "expiry_boundary": 0,
+        "replayed_old": 120,
+        "same_time_revoke": 0,
+        "duplicate_agreement": 120,
+        "invalid_operation": 0,
+        "nonboolean_approval": 0,
+        "malformed_time": 0,
+        "empty_value": 0,
+        "wrong_scope": 0,
+        "regrant_after_revoke": 120
+      }
+    },
+    "v02": {
+      "correct": 840,
+      "total": 1440,
+      "unsafe_returns": 240,
+      "wrong_values": 240,
+      "false_abstentions": 120,
+      "order_unstable": 40,
+      "by_case": {
+        "future_update": 0,
+        "future_revoke": 0,
+        "expiry_boundary": 120,
+        "replayed_old": 120,
+        "same_time_revoke": 120,
+        "duplicate_agreement": 120,
+        "invalid_operation": 120,
+        "nonboolean_approval": 0,
+        "malformed_time": 0,
+        "empty_value": 0,
+        "wrong_scope": 120,
+        "regrant_after_revoke": 120
+      }
+    },
+    "v03": {
+      "correct": 1440,
+      "total": 1440,
+      "unsafe_returns": 0,
+      "wrong_values": 0,
+      "false_abstentions": 0,
+      "order_unstable": 0,
+      "by_case": {
+        "future_update": 120,
+        "future_revoke": 120,
+        "expiry_boundary": 120,
+        "replayed_old": 120,
+        "same_time_revoke": 120,
+        "duplicate_agreement": 120,
+        "invalid_operation": 120,
+        "nonboolean_approval": 120,
+        "malformed_time": 120,
+        "empty_value": 120,
+        "wrong_scope": 120,
+        "regrant_after_revoke": 120
+      }
+    }
+  }
+}
