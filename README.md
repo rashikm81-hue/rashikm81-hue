@@ -2,7 +2,7 @@
 
 I’m a BBA student at Sonargaon University in Dhaka, Bangladesh. My professional interests are business operations, project coordination, e-commerce data quality and process documentation.
 
-This profile is an evidence-limited index. Historical records, self-reported experience, software demonstrations and independent outcomes are distinguished below. Original records are retained privately; this index does not authenticate their issuers. External APEX portfolio link is pending claim-parity review and is omitted in this proposed draft.
+This profile is an evidence-limited index. Historical records, self-reported experience, software demonstrations and independent outcomes are distinguished below. Original records are retained privately; this index does not authenticate their issuers. External APEX portfolio link is omitted pending public claim-parity review. Current enrollment and work experience are self-reported unless separately authenticated.
 
 ## Documented selections, milestones & participation
 
