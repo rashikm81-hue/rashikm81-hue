@@ -1,0 +1,40 @@
+{
+  "version": "0.1",
+  "checked": "2026-12-10",
+  "nominations": [
+    {
+      "id": "BN-SRC-001",
+      "name": "Bangladesh National Corpus (BdNC)",
+      "url": "https://corpus.bangla.gov.bd/",
+      "use": "Bangla and Romanized Bangla corpus discovery",
+      "license": "Per-resource terms not verified",
+      "status": "metadata-only; do not ingest"
+    },
+    {
+      "id": "BN-SRC-002",
+      "name": "BanglaBERT / BLUB",
+      "url": "https://aclanthology.org/2022.findings-naacl.98/",
+      "dataset_url": "https://github.com/csebuetnlp/banglabert",
+      "use": "Prior art and evaluation baselines",
+      "license": "Check each underlying dataset and split",
+      "status": "metadata-only; do not ingest"
+    },
+    {
+      "id": "BN-SRC-003",
+      "name": "Mozilla Common Voice Bengali",
+      "url": "https://commonvoice.mozilla.org/en/datasets",
+      "license_url": "https://common-voice.github.io/common-voice-docs/en/datasets/",
+      "use": "Future Bangla speech accessibility research",
+      "license": "Publisher reports CC0 for language datasets; verify version, terms and speech privacy before any reuse",
+      "status": "metadata-only; do not ingest"
+    },
+    {
+      "id": "BN-SRC-004",
+      "name": "Bangla NLP resources",
+      "url": "https://github.com/banglanlp/bnlp-resources",
+      "use": "Discover established Bengali NLP tasks and references",
+      "license": "Mixed; some resources lack license information",
+      "status": "metadata-only; do not ingest"
+    }
+  ]
+}
