@@ -1,66 +1,69 @@
 # Rashik Rubab Mosaddek
 
-I’m a BBA student at Sonargaon University in Dhaka, Bangladesh. I’m open to business operations, project coordination and process documentation roles.
+I’m a BBA student at Sonargaon University in Dhaka, Bangladesh. My professional interests are business operations, project coordination, e-commerce data quality and process documentation.
 
-[Visit my APEX business portfolio](https://rashik-mosaddek-apex-rashikm81-9272.vercel.app)
+This profile is an evidence-limited index. Historical records, self-reported experience, software demonstrations and independent outcomes are distinguished below. Original records are retained privately; this index does not authenticate their issuers. External APEX portfolio link is pending claim-parity review and is omitted in this proposed draft.
 
-## Selected achievements
+## Documented selections, milestones & participation
 
-### International delegate selections
+### International delegate selections — selection only
 
 - **Istanbul International Model United Nations — selected delegate, 25 November 2022.** Organizer-issued Letter of Affirmation and registration confirmation for the planned February 2023 conference in Istanbul.
 - **Best Diplomats Türkiye — selected delegate, 24 November 2022.** Organizer-issued Letter of Acceptance for the planned February 2023 simulation conference, subject to fee-based confirmation.
 
 Selection is documented; attendance, awards and official diplomatic or United Nations affiliation are not claimed.
 
-### Google Local Guides — community contribution
+### Google Local Guides — dated historical metrics
 
-| Historical milestone | Result |
-| --- | --- |
-| Dhaka, 2020 | Top 15% of local contributors by points earned; 76 contributions that year |
-| January 2022 annual report | Level 5 · 703 points |
-| September 2023 | 908,166 photo views across 18 photos |
-| September 2023 | 500,000 views of an added place (Moonlight Kitchen) |
-| September 2023 | 35 reviews · 3,100 review views |
-| July 2024 | Individual review exceeded 1,000 views |
-| November 2026 | Individual photo exceeded 10,000 views |
+| Snapshot date | Metric type | Historical result |
+| --- | --- | --- |
+| Dhaka, 2020 | Rank / contributions | Top 15% of local contributors by points earned; 76 contributions that year |
+| January 2022 annual report | Level / points | Level 5 · 703 points |
+| September 2023 | Photo views | 908,166 across 18 photos |
+| September 2023 | Place views | 500,000 views of an added place (Moonlight Kitchen) |
+| September 2023 | Review count / views | 35 reviews · 3,100 review views |
+| July 2024 | Individual review views | Exceeded 1,000 |
+| November 2026 | Individual photo views | Exceeded 10,000 |
 
-Source: dated Google Local Guides milestone and annual-report emails. These are historical snapshots and separate metrics, not unique people reached, business revenue or current totals.
+Source: dated Google Local Guides milestone and annual-report emails, reported in this portfolio. These are historical snapshots and separate metrics, not unique people reached, business revenue or current totals. Underlying email exhibits have not been independently reviewed in this audit.
 
-### Cultural heritage, communication and community
+### Training, participation and school award (2013–2015)
 
-- **Tamaddun Majlish (2014):** participation in the essay competition commemorating the 115th birth anniversary of National Poet Kazi Nazrul Islam.
-- **Basic News Production (2013):** workshop completion; certificate bears CTFB and UNICEF marks.
-- **National Institute of Mass Communication (2013):** participation in radio and television programme production training.
-- **Trinity School & College (2015):** runner-up in the school debate competition.
-- **Sebabratee Mukta Scout Group (2015):** participation in the group's 40th-anniversary cycle hike.
+- **[Training] Basic News Production (2013):** workshop completion; certificate bears CTFB and UNICEF marks. These marks do not establish endorsement.
+- **[Training] National Institute of Mass Communication (2013):** participation in radio and television programme production training.
+- **[Participation] Tamaddun Majlish (2014):** participation in the essay competition commemorating the 115th birth anniversary of National Poet Kazi Nazrul Islam.
+- **[School award] Trinity School & College (2015):** runner-up in the school debate competition.
+- **[Participation] Sebabratee Mukta Scout Group (2015):** participation in the group's 40th-anniversary cycle hike.
 
 Source-supported summaries; original letters and certificate photographs are retained privately for review. Issuer authentication is not claimed.
 
-## Selected work
+## Selected work and project stages
 
-- **ARISTA · Site Manager, 2021–2024.** I coordinated construction-site teams, monitored quality and kept stakeholders informed about progress.
-- **Global Citizen / GlobalEd · Campaign planning.** I outlined a Pohela Boishakh IELTS and study-abroad campaign using QR enquiries and branch-level lead tracking.
-- **RM SellerDesk · In development.** I documented a workflow for writing product listings in Bangla and English. It starts with one Facebook seller checking the price, measurements and options that buyers repeatedly ask about.
+- **[Self-reported role] ARISTA · Site Manager, 2021–2024.** I coordinated construction-site teams, monitored quality and kept stakeholders informed about progress.
+- **[Campaign plan] Global Citizen / GlobalEd.** I outlined a Pohela Boishakh IELTS and study-abroad campaign using QR enquiries and branch-level lead tracking. Date and executed conversion metrics not established in this audit.
+- **[Pre-commercial] RM SellerDesk.** I documented a workflow for writing product listings in Bangla and English. It starts with one Facebook seller checking the price, measurements and options that buyers repeatedly ask about. Date and paid adoption not established in this audit.
 
 ## Current learning
 
 I’m learning Git, GitHub and Linux to document project decisions and track how my work changes over time.
 
-## Applied AI and data quality — working demonstration
+## Applied AI and data quality — working demonstrations
 
-- [Catalogue Label Quality Assurance](projects/catalog_label_qa.py): a dependency-free Python example for detecting annotation disagreement, invalid categories and duplicate SKUs in a fictional e-commerce catalogue. Includes CSV export and self-tests.
-- Tested on a Linux workstation: 8 assertions passed. The 12 synthetic records include 3 intentional disagreements for human review. This is a demonstration, not client work or a production accuracy claim.
-
-Run locally with `python3 projects/catalog_label_qa.py --self-test --export sample_catalog.csv`.
-
-### Version 2: CSV audit and report generation
-
-[Source code](projects/catalog_label_qa_v2.py) — imports a catalogue CSV, identifies records needing human review, and produces a JSON summary and review queue CSV. Local processing; no API keys or dependencies beyond Python. Tested on Linux: 16 self-test checks passed using synthetic inputs. Rule-based quality checks, not a trained classifier.
+- [Catalogue Label Quality Assurance](projects/catalog_label_qa.py): rule-based Python example for detecting annotation disagreement, invalid categories and duplicate SKUs in a fictional e-commerce catalogue. The built-in test reports 8 assertions. The 12 synthetic records include 3 intentional disagreements for human review.
+- [Version 2 CSV audit](projects/catalog_label_qa_v2.py): imports a catalogue CSV and produces a JSON summary and CSV review queue. The self-test reports 8 original assertions plus 8 additional CSV/report checks. These are overlapping test sets, not 24 independent observations. No client work or trained classifier is claimed.
 
 ```bash
-python3 projects/catalog_label_qa_v2.py --export sample_catalog.csv
-python3 projects/catalog_label_qa_v2.py --self-test --input sample_catalog.csv --report-dir qa_report
+python3 projects/catalog_label_qa.py --self-test
+python3 projects/catalog_label_qa_v2.py --self-test
 ```
 
-Required CSV columns: `sku`, `title`, `label_a`, `label_b`, `status`. Use only authorized input; report directories must not already exist.
+Required CSV columns: `sku`, `title`, `label_a`, `label_b`, `status`. Use only authorized input; report directories must not already exist. A successful process exit is not sufficient proof that a catalogue is valid: inspect validation errors and review flags. Empty data and SKU normalization require separate controls. Public CI evidence is pending until an actual successful run is linked.
+
+## Open review — NEXUS বাংলা
+
+- [Independent reviewer call](https://github.com/rashikm81-hue/rashikm81-hue/issues/1): three distinct reviewer roles sought; 100 AI-authored development fixtures are not the proposed independently authored held-out set.
+- [Public source registry nominations](https://github.com/rashikm81-hue/rashikm81-hue/issues/2): link-only nominations are subject to provenance and rights review before reuse.
+
+As of 10 December 2026, no independent signed-off reviews or nomination comments were found in these two threads. This is an independent student-led initiative, not an official OpenAI programme or partnership.
+
+**AI assistance disclosure:** OpenAI ChatGPT assisted the portfolio wording and software-development work. Human authorship, independent review, credential verification and commercial acceptance must be documented separately.

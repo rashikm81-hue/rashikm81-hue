@@ -1,0 +1,21 @@
+# PROPOSED ONLY: place at .github/workflows/qa-verify.yml after explicit owner review.
+name: Synthetic catalogue QA verification
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2; recheck allowed/pinned revision before activation
+        with:
+          persist-credentials: false
+      - name: Run built-in synthetic checks
+        run: |
+          python3 --version
+          python3 projects/catalog_label_qa.py --self-test
+          python3 projects/catalog_label_qa_v2.py --self-test
+      - name: Verify synthetic report and input boundary
+        run: python3 projects/verify_catalog_fixture.py
