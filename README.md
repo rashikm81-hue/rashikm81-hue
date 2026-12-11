@@ -51,13 +51,16 @@ I’m learning Git, GitHub and Linux to document project decisions and track how
 
 - [Catalogue Label Quality Assurance](projects/catalog_label_qa.py): rule-based Python example for detecting annotation disagreement, invalid categories and duplicate SKUs in a fictional e-commerce catalogue. The built-in test reports 8 assertions. The 12 synthetic records include 3 intentional disagreements for human review.
 - [Version 2 CSV audit](projects/catalog_label_qa_v2.py): imports a catalogue CSV and produces a JSON summary and CSV review queue. The self-test reports 8 original assertions plus 8 additional CSV/report checks. These are overlapping test sets, not 24 independent observations. No client work or trained classifier is claimed.
+- [Version 3 public review candidate](projects/catalog_label_qa_v3.py) — published 11 December 2026. The AI-assisted revision adds strict CSV parsing and a nonzero exit for empty input or reported validation errors. [Release evidence](projects/catalog_label_qa_v3_evidence.md) records 16 built-in checks and 19 synthetic CLI regression cases; [public regression runner](projects/catalog_label_qa_v3_tests.py) permits reproducibility. These are development tests, not independent validation, label accuracy, certification, or client outcomes.
 
 ```bash
 python3 projects/catalog_label_qa.py --self-test
 python3 projects/catalog_label_qa_v2.py --self-test
+python3 projects/catalog_label_qa_v3.py --self-test
+python3 projects/catalog_label_qa_v3_tests.py
 ```
 
-Required CSV columns: `sku`, `title`, `label_a`, `label_b`, `status`. Use only authorized input; report directories must not already exist. A successful process exit is not sufficient proof that a catalogue is valid: inspect validation errors and review flags. Empty data and SKU normalization require separate controls. Public CI evidence is pending until an actual successful run is linked.
+Required CSV columns: `sku`, `title`, `label_a`, `label_b`, `status`. Use only authorized input; report directories must not already exist. A successful process exit is not sufficient proof that a catalogue is valid: inspect validation errors and review flags. V3 rejects empty inputs and reported validation errors with a nonzero exit. SKU case sensitivity and Unicode identity semantics remain subject to review. Public CI evidence is pending until an actual successful run is linked.
 
 ## Open review — NEXUS বাংলা
 
