@@ -49,6 +49,9 @@ I’m learning Git, GitHub and Linux to document project decisions and track how
 
 ## Applied AI and data quality — working demonstrations
 
+**[When a better average hides a worse decision](projects/synthetic-decisions.md)** · 12 December 2026  
+Two simulated business cases explore how a change in demand mix or error costs can reverse a decision. Includes summary data and reproducible calculations.
+
 **[Why review status can give away the answer](projects/catalogue-agreement-audit.md)** · 12 December 2026  
 A reproducible analysis of 12 synthetic items finds 75% label agreement (κ = 0.6842). All three disagreements already carry a review flag. The note includes a runnable calculation and a proposal for a blinded test.
 
