@@ -49,6 +49,9 @@ I’m learning Git, GitHub and Linux to document project decisions and track how
 
 ## Applied AI and data quality — working demonstrations
 
+**[Why review status can give away the answer](projects/catalogue-agreement-audit.md)** · 12 December 2026  
+A reproducible analysis of 12 synthetic items finds 75% label agreement (κ = 0.6842). All three disagreements already carry a review flag. The note includes a runnable calculation and a proposal for a blinded test.
+
 - [Catalogue Label Quality Assurance](projects/catalog_label_qa.py): rule-based Python example for detecting annotation disagreement, invalid categories and duplicate SKUs in a fictional e-commerce catalogue. The built-in test reports 8 assertions. The 12 synthetic records include 3 intentional disagreements for human review.
 - [Version 2 CSV audit](projects/catalog_label_qa_v2.py): imports a catalogue CSV and produces a JSON summary and CSV review queue. The self-test reports 8 original assertions plus 8 additional CSV/report checks. These are overlapping test sets, not 24 independent observations. No client work or trained classifier is claimed.
 - [Version 3 public review candidate](projects/catalog_label_qa_v3.py) — published 11 December 2026. The AI-assisted revision adds strict CSV parsing and a nonzero exit for empty input or reported validation errors. [Release evidence](projects/catalog_label_qa_v3_evidence.md) records 16 built-in checks and 19 synthetic CLI regression cases; [public regression runner](projects/catalog_label_qa_v3_tests.py) permits reproducibility. These are development tests, not independent validation, label accuracy, certification, or client outcomes.
