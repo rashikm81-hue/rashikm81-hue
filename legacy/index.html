@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b302c">
+<title>RM Legacy · হাতবদল / Pass it on</title>
+<style>
+:root{--ink:#0b302c;--jade:#11614f;--gold:#ffbd54;--paper:#fcf6e8;--fine:#d3cbb5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 "Noto Sans Bengali",Arial,sans-serif}
+html[lang=bn] .en,html[lang=en] .bn,[hidden]{display:none!important}
+:focus-visible{outline:3px dashed #bd5314;outline-offset:5px}
+.wrap{width:min(1160px,90%);margin:auto}
+header,footer,.intro{background:var(--ink);color:var(--paper)}
+nav,.logo,.shelf>a,.end,.actions{display:flex;justify-content:space-between;align-items:center;gap:16px}
+nav{padding:19px 0;border-bottom:1px solid #ffffff36}
+.logo{font:28px Georgia,serif;gap:11px;letter-spacing:-1px}
+.logo svg{width:37px}
+button,a{color:inherit;font:inherit;cursor:pointer}
+button{border:none;background:none}
+#lang{font-size:16px;border:1px solid #ffffff60;padding:6px 18px;border-radius:30px}
+#lang:hover{background:#ffffff19}
+.intro .wrap{display:grid;grid-template-columns:44% 56%;align-items:center;padding:46px 0 54px}
+.intro article{padding-right:8%}
+.eyebrow{font:bold 12px/1.5 Arial,sans-serif;letter-spacing:2px;color:var(--jade)}
+.intro .eyebrow,footer a{color:var(--gold)}
+h1,h2,h3{line-height:1.22;font-family:Georgia,"Noto Serif Bengali",serif;margin:0}
+h1{font-size:clamp(50px,6.6vw,90px);font-weight:500;letter-spacing:-.045em;margin:.2em 0}
+.bn{letter-spacing:normal}
+h1 .bn{font-weight:700}
+p{margin:10px 0 20px}
+.intro p{color:#f4eeda;max-width:410px;font-size:clamp(17px,1.53vw,20px)}
+.art{display:block;width:100%;height:auto;border:1px solid #e2c991}
+.primary{background:var(--gold);color:var(--ink);display:inline-flex;align-items:center;justify-content:center;gap:20px;text-decoration:none;padding:13px 20px 11px;font-weight:bold;border-radius:5px}
+.primary:hover{background:#ffd184}
+.secondary{text-underline-offset:5px;font-size:16px}
+.actions{justify-content:flex-start;flex-wrap:wrap;gap:18px}
+#play{display:grid;grid-template-columns:41% 54%;gap:5%;padding:66px 0;align-items:start}
+h2{font-size:clamp(32px,3.5vw,47px);margin:14px 0}
+h3{font-size:24px;margin:16px 0}
+dl{margin:14px 0 0}
+dl div{display:flex;justify-content:space-between;border-top:1px solid var(--fine);padding:9px 0}
+dd{margin:0;font-weight:bold}
+.panel{padding:clamp(18px,3vw,36px);background:#fffdf6;border:1px solid var(--fine);box-shadow:5px 5px 0 #e9dfc9;border-radius:5px}
+#spines{display:flex;align-items:end;height:98px;gap:3px;border-bottom:6px solid var(--ink);margin-top:14px}
+#spines i{flex:1;position:relative;border-radius:3px 3px 0 0;background:var(--jade);border:1px solid #0b302c50}
+#spines i:before{content:"";position:absolute;left:0;right:0;top:13%;height:5px;border-block:1px solid #fff5cf}
+#spines i:after{content:"";position:absolute;left:25%;width:50%;bottom:10%;height:4px;background:#fff5cf}
+#spines .wait{background:repeating-linear-gradient(45deg,#bbd9c9 0 4px,#fff 4px 7px)}
+#spines .maybe{background:#cd8522}
+#spines .no{background:#924338}
+.key{display:flex;gap:14px;flex-wrap:wrap;font-size:15px;margin:14px 0 26px}
+.key b:before{content:"";display:inline-block;width:10px;height:10px;margin-right:6px;background:var(--jade)}
+.key b:nth-child(2):before{background:#cd8522}.key b:last-child:before{background:#924338}
+#choices{display:flex;gap:12px}
+#choices button{flex:1;background:#f7f3e7;border:1px solid #a09b83;color:var(--ink);padding:10px;border-radius:5px;font-size:23px;font-weight:bold}
+#choices button:hover,#choices button[aria-pressed=true]{background:var(--jade);color:white}
+#feedback:not(:empty),#totals{padding:14px;background:#e8efdf;border-left:4px solid var(--jade);margin-top:18px}
+#feedback.hint{background:#fff1cd;border-color:#cb8e18}
+#next{margin-top:16px}
+label{display:block;font-weight:bold}
+input{width:100%;margin:16px 0;accent-color:var(--jade)}
+summary{cursor:pointer;color:var(--jade);font-weight:bold;margin:16px 0 8px}
+#reset{text-decoration:underline;text-underline-offset:5px;font-size:16px;padding:0}
+.shelf{border-top:2px solid var(--ink);padding:38px 0 55px}
+.shelf>a{border-top:1px solid var(--fine);text-decoration:none;padding:18px 0}
+.shelf>a:hover strong{text-decoration:underline;text-underline-offset:5px}
+.shelf small{display:block;color:#385950}
+.shelf strong{font-family:Georgia,"Noto Serif Bengali",serif;font-size:23px}
+.kind{font:bold 12px Arial;letter-spacing:1px;color:var(--jade);white-space:nowrap}
+footer{font-size:15px;padding:30px 0}
+.end{flex-wrap:wrap}
+@media(max-width:800px){
+.intro .wrap,#play{display:flex;flex-direction:column;gap:28px;align-items:stretch;padding:30px 0}
+.intro article{padding:0}.intro p{max-width:none}
+h1{font-size:clamp(48px,12vw,76px)}
+.logo{font-size:24px}nav{padding:14px 0}
+#spines{gap:2px}.key{gap:8px 12px}
+}
+@media(max-width:480px){body{font-size:16px}.intro .wrap{gap:22px}.shelf strong{font-size:19px}.actions{gap:12px}.primary{padding:10px 14px;gap:12px}.key{font-size:13px}#lang{padding:6px 12px}}
+</style>
+</head>
+<body>
+<header><nav class="wrap">
+<div class="logo"><svg aria-hidden="true" viewBox="0 0 40 34" fill="none" stroke="#ffbd54" stroke-width="2"><path d="M2 5q9 0 18 7 9-7 18-7v21q-9 0-18 6-9-6-18-6zM20 12v20M7 11l9 4m-9 2 9 4m8-6 9-4m-9 10 9-4"/><circle cx="20" cy="4" r="3" fill="#ffbd54"/></svg>RM Legacy</div>
+<button id="lang" lang="en">English</button>
+</nav></header>
+<main>
+<div class="intro"><div class="wrap">
+<article>
+<div class="eyebrow">RASHIK RUBAB MOSADDEK &nbsp; / &nbsp; DHAKA</div>
+<h1><span class="bn">হাতবদল</span><span class="en">Pass it on</span></h1>
+<p class="bn">তোমার স্কুলে বই বদলের মেলা। হাতে ৬৮০ টাকা। মেলা শুরু হওয়ার আগে বন্ধুর সঙ্গে ঠিক করো, কোন বইগুলো টেবিলে রাখবে।</p>
+<p class="en">Your school has 680 taka for a book swap. Before the doors open, decide with a friend which books belong on the table.</p>
+<div class="actions">
+<a class="primary" href="#play"><span class="bn">শুরু করো</span><span class="en">Start the swap</span> ↓</a>
+<a class="secondary" href="Pass-it-on.pdf"><span class="bn">ছাপার কপি</span><span class="en">Worksheet</span> · PDF</a>
+</div>
+</article>
+<img class="art" src="dhaka.jpg" alt="ঢাকার নদীর ধারে দুই বন্ধু একটি বই বিনিময় করছে" width="1536" height="1024">
+</div></div>
+<div class="wrap">
+<section id="play">
+<div>
+<div class="eyebrow">01 &nbsp; / &nbsp; <span class="bn">বই বদলের মেলা</span><span class="en">BOOK EXCHANGE</span></div>
+<h2><span class="bn">২৪টি বই এসেছে</span><span class="en">24 books arrive</span></h2>
+<p class="bn">মালিক অনুমতি দিলে তবেই বই রাখা যাবে। টেবিলের ভাড়া একবার দিতে হবে। যে বইগুলো রাখবে শুধু সেগুলোর জন্য একটি করে মলাট কিনবে।</p>
+<p class="en">Each book needs its owner’s permission. Pay one rental fee for the table, then buy one cover for each book you put out.</p>
+<dl>
+<div><dt><span class="bn">বাজেট</span><span class="en">Budget</span></dt><dd id="budget"></dd></div>
+<div><dt><span class="bn">টেবিল ভাড়া</span><span class="en">Table rental</span></dt><dd id="rent"></dd></div>
+<div><dt><span class="bn">প্রতি মলাট</span><span class="en">Each cover</span></dt><dd id="unit"></dd></div>
+</dl>
+</div>
+<div class="panel">
+<div class="eyebrow" id="stage"></div>
+<div id="spines" aria-hidden="true"></div>
+<div class="key">
+<b><span class="bn">১৮ হ্যাঁ</span><span class="en">18 yes</span></b>
+<b><span class="bn">৪ উত্তর বাকি</span><span class="en">4 pending</span></b>
+<b><span class="bn">২ না</span><span class="en">2 no</span></b>
+</div>
+<noscript>অনুশীলনটি করতে উপরের PDF খুলুন। Open the worksheet above to play without JavaScript.</noscript>
+<h3 id="question" tabindex="-1"></h3>
+<div id="choices" role="group" aria-labelledby="question"></div>
+<div id="feedback" role="status"></div>
+<button class="primary" id="next" hidden></button>
+<div id="explore" hidden>
+<label for="slider"><span class="bn">ভাড়া বদলাও</span><span class="en">Change the rent</span> · <output id="cost"></output></label>
+<input type="range" id="slider" min="100" max="680" step="5" value="280">
+<div id="totals" aria-live="polite"></div>
+<details id="rule"><summary><span class="bn">ভাড়ার সীমা মিলিয়ে দেখো</span><span class="en">Check the rent limit</span></summary>
+<span class="bn">১৮টি মলাটের খরচ ১৮ × ২৫ = ৪৫০ টাকা। ভাড়া ৬৮০ − ৪৫০ = ২৩০ টাকা বা তার কম হলে সব কটি রাখা যাবে।</span>
+<span class="en">18 covers cost 18 × 25 = 450 taka. That leaves 680 − 450 = 230 taka. At any rent up to 230, all 18 fit.</span></details>
+<p class="bn">ডোরাকাটা বইগুলো অপেক্ষায় আছে। বাছাই ন্যায্য করতে নামের বদলে বইয়ের নম্বর দিয়ে লটারি করতে পারো। বন্ধুকে খরচের তথ্য আর অনুমতির সংখ্যা জানাও। উত্তর না দেখে ও কি একই হিসাব পেল?</p>
+<p class="en">Striped books have to wait. A draw using book numbers can give every eligible book a fair chance. Give a friend the costs and permission counts. Can they reproduce your result?</p>
+<button id="reset"><span class="bn">আবার শুরু করো</span><span class="en">Start over</span></button>
+</div>
+</div>
+</section>
+<section class="shelf" id="library">
+<div class="eyebrow">02 &nbsp; / &nbsp; <span class="bn">আরও অনুশীলন</span><span class="en">MORE TO TRY</span></div>
+<h2><span class="bn">বন্ধুকে শেখাও</span><span class="en">Teach a friend</span></h2>
+<a href="../open-math/Open-Math.html"><span><strong>খোলা খাতা · Open Math</strong><small class="bn">টাকা ফেরত দেওয়ার অঙ্ক করো। একই সেট নিয়ে বন্ধুকে যাচাই করতে বলো।</small><small class="en">Make change in taka and compare the same set with a friend.</small></span><span class="kind">BN / EN →</span></a>
+<a href="../open-math/Math-Book.pdf"><span><strong><span class="bn">৯৬টি অঙ্কের খাতা</span><span class="en">96 questions on paper</span></strong><small class="bn">পঞ্চম পাতা থেকে শুরু করো। শেষ দুই পাতায় উত্তর আছে।</small><small class="en">Start on page 5. The last two pages hold the answer keys.</small></span><span class="kind">PDF →</span></a>
+<a href="../youth-lab/RM-Lab.html"><span><strong>RM Youth Lab</strong><small class="bn">দাম কমালে কত লাভ থাকে? এআই কখন ডাকনাম ব্যবহার বন্ধ করবে?</small><small class="en">Explore discounts, conflicting labels and consent in Bangla.</small></span><span class="kind">BN →</span></a>
+<a href="../Portfolio.html"><span><strong><span class="bn">ভুলটা কোথায়?</span><span class="en">Spot the conflict</span></strong><small class="bn">অনুমোদন পাওয়া ডেস্ক ম্যাটের দুই বিভাগ কেন মিলছে না?</small><small class="en">Find the approved desk mat with two different categories.</small></span><span class="kind">BN / EN →</span></a>
+<a href="../chatty-nexus-open/publications/005-nexus-bangla-rural-learning.md"><span><strong>NEXUS বাংলা</strong><small class="bn">এআইয়ের উত্তর বই বা শিক্ষকের সঙ্গে মিলিয়ে নাও।</small><small class="en">A Bangla guide to checking what AI tells you.</small></span><span class="kind">BN · MD →</span></a>
+</section>
+</div>
+</main>
+<footer><div class="wrap end"><div>Rashik Rubab Mosaddek · Dhaka · 2026<br>
+<span class="bn">কাল্পনিক অনুশীলন ও প্রচ্ছদ এআইয়ের সহায়তায় তৈরি।</span><span class="en">Fictional exercise and illustration created with AI assistance.</span></div>
+<a href="https://github.com/rashikm81-hue/rashikm81-hue/tree/main/legacy"><span class="bn">অনলাইন সংগ্রহ</span><span class="en">Online collection</span> →</a></div></footer>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const pick = (bn,en) => document.documentElement.lang === 'bn' ? bn : en;
+const num = n => n.toLocaleString(pick('bn-BD','en'));
+const money = n => '৳' + num(n);
+const budget = 680, unit = 25, permitted = 18;
+let step = 0, selection = null;
+const rent = () => step === 2 ? Number(byId('slider').value) : step === 1 ? 280 : 180;
+const capacity = () => Math.floor((budget - rent()) / unit);
+const allowed = () => Math.min(permitted, capacity());
+for (let i=0; i<24; i++){
+  const book = document.createElement('i');
+  book.style.height = (56 + (i*13)%36) + 'px';
+  byId('spines').append(book);
+}
+function updateShelf(){
+  byId('budget').textContent = money(budget);
+  byId('rent').textContent = byId('cost').textContent = money(rent());
+  byId('unit').textContent = money(unit);
+  const count = allowed(), remaining = budget - rent() - unit*count;
+  Array.from(byId('spines').children).forEach((el,i)=>{
+    el.className = i>=22 ? 'no' : i>=18 ? 'maybe' : step===2 && i>=count ? 'wait' : '';
+  });
+  byId('totals').textContent = pick(
+    'টেবিলে '+num(count)+'টি · অপেক্ষায় '+num(permitted-count)+'টি · বাকি '+money(remaining),
+    num(count)+' on display · '+num(permitted-count)+' waiting · '+money(remaining)+' left');
+}
+function check(){
+  const correct = selection === allowed();
+  const feedback = byId('feedback');
+  feedback.className = correct ? '' : 'hint';
+  feedback.textContent = selection===null ? '' : correct ?
+    (step===0 ? pick('ঠিক! ২০টি মলাট কেনা যায়। অনুমতি আছে ১৮টির। খরচ ১৮০ + ১৮ × ২৫ = ৬৩০ টাকা। বাকি ৫০ টাকা।','Right! You can afford 20 covers, but only 18 owners agreed. Spend 180 + 18 × 25 = 630 taka. Keep 50 taka.') :
+      pick('ঠিক! ৬৮০ − ২৮০ = ৪০০ টাকা। ৪০০ ÷ ২৫ = ১৬টি মলাট। অনুমতি পাওয়া ২টি বই অপেক্ষায় থাকবে।','Right! 680 − 280 = 400 taka. That buys 16 covers at 25 each. Two eligible books must wait.')) :
+    selection > permitted ? pick('উত্তর না পেলে অনুমতি ধরে নেওয়া যায় না। কতজন হ্যাঁ বলেছে দেখো।','Silence is not permission. Count the yes replies and try again.') :
+    selection > capacity() ? pick('আগে টেবিলের নতুন ভাড়া বাদ দাও। বাকি টাকায় কয়টি মলাট হয়?','Subtract the new rent first. How many covers can the rest buy?') :
+    pick('আরও বই রাখার সুযোগ আছে। ভাড়া বাদ দিয়ে আবার ভাগ করো।','There is room for more. Subtract the rent and divide again.');
+  byId('next').hidden = !correct;
+  for(const button of byId('choices').children)
+    button.setAttribute('aria-pressed',Number(button.value)===selection);
+}
+function render(){
+  const bn = document.documentElement.lang === 'bn';
+  byId('lang').textContent = pick('English','বাংলা');
+  byId('lang').lang = bn ? 'en' : 'bn';
+  document.querySelector('.art').alt = pick('ঢাকার নদীর ধারে দুই বন্ধু একটি বই বিনিময় করছে','Two friends pass a book by the river in Dhaka.');
+  byId('stage').textContent = [pick('প্রথম হিসাব','FIRST PLAN'),pick('নতুন ভাড়া','HIGHER RENT'),pick('নিজে পরীক্ষা করো','TEST YOUR OWN PLAN')][step];
+  byId('question').textContent = [
+    pick('সর্বোচ্চ কয়টি বই রাখতে পারবে?','How many books can you put out at most?'),
+    pick('ভাড়া ২৮০ টাকা হলে সর্বোচ্চ কয়টি রাখা যাবে?','Rent rises to 280 taka. What is the new maximum?'),
+    pick('কখন সব ১৮টি বই রাখা যায়?','When can you fit all 18 books?')][step];
+  byId('choices').replaceChildren();
+  byId('choices').hidden = step===2;
+  byId('explore').hidden = step!==2;
+  byId('next').textContent = step===0 ? pick('ভাড়া বাড়িয়ে দেখো →','Raise the rent →') : pick('এবার নিজে করো →','Experiment →');
+  for(const n of [[20,18,24],[18,14,16],[]][step]){
+    const button = document.createElement('button');
+    button.value = n;
+    button.textContent = num(n);
+    button.onclick = ()=>{
+      selection=n;
+      check();
+      (byId('next').hidden ? byId('feedback') : byId('next')).scrollIntoView({block:'nearest'});
+    };
+    byId('choices').append(button);
+  }
+  updateShelf();
+  check();
+}
+function go(n){
+  step=n;
+  byId('rule').open=false;
+  selection=null;
+  byId('slider').value=280;
+  render();
+  byId('question').focus({preventScroll:true});
+  const small = window.matchMedia('(max-width:800px)').matches;
+  const target = small && n > 0 ? document.querySelector('.panel') : byId('play');
+  target.scrollIntoView();
+}
+byId('lang').onclick = ()=>{document.documentElement.lang=pick('en','bn');render()};
+byId('next').onclick = ()=>go(step+1);
+byId('slider').oninput = updateShelf;
+byId('reset').onclick = ()=>go(0);
+render();
+</script>
+</body>
+</html>

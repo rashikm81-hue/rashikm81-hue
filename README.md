@@ -6,6 +6,14 @@ I build offline learning tools in Bangla and English and write about practical d
 
 I use small, reproducible examples to show how I would check a catalogue, prioritize a review queue and explain a business decision. My student status and work experience are self-reported. These public examples use fictional records.
 
+## [RM Legacy · হাতবদল](legacy/)
+
+[<img src="legacy/dhaka.jpg" alt="হাতবদল · Two friends exchanging a book in Dhaka" width="560">](legacy/)
+
+**স্কুলের মেলায় ২৪টি বই এসেছে। ৬৮০ টাকা থাকলে কতগুলো রাখা যাবে?** বাজেটের পাশাপাশি বইয়ের মালিক কী বলেছেন, সেটাও হিসাবের অংশ।
+
+[বাংলায় খেলো / Try the book swap](legacy/) · [Print a worksheet in Bangla or English](legacy/Pass-it-on.pdf) · [Download the offline collection](https://github.com/rashikm81-hue/rashikm81-hue/raw/refs/heads/main/legacy/RM-Legacy.zip)
+
 ## RM Youth Lab · তুমি হলে কী করতে?
 
 **২০টি চাবির রিংয়ের প্রতিটিতে ২০ টাকা ছাড় দিলে মোট লাভ কত কমবে?** আগে আন্দাজ করো, তারপর দাম বদলে দেখো। বন্ধুর সঙ্গে আরও দুটো সিদ্ধান্ত নাও। কোন পণ্যের তথ্য আবার যাচাই করবে? কেউ অনুমতি ফিরিয়ে নিলে এআই কীভাবে উত্তর দেবে?
