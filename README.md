@@ -1,8 +1,55 @@
 # Rashik Rubab Mosaddek
 
+**Business operations · E-commerce data quality · Dhaka, Bangladesh**
+
 I’m a BBA student at Sonargaon University in Dhaka, Bangladesh. My professional interests are business operations, project coordination, e-commerce data quality and process documentation.
 
-This profile is an evidence-limited index. Historical records, self-reported experience, software demonstrations and independent outcomes are distinguished below. Original records are retained privately; this index does not authenticate their issuers. External APEX portfolio link is omitted pending public claim-parity review. Current enrollment and work experience are self-reported unless separately authenticated.
+I use small, reproducible examples to show how I would check a catalogue, prioritize a review queue and explain a business decision. My student status and work experience are self-reported. These public examples use fictional records.
+
+## Start here
+
+**[Download the interactive demo · English / বাংলা](https://github.com/rashikm81-hue/rashikm81-hue/raw/refs/heads/main/Portfolio.html)** · [View the HTML source](Portfolio.html)
+
+Open the downloaded file in a browser. Select **05A** and switch from **Status only** to **Conflicts only**. The desk mat is marked approved even though its two labels disagree. All 24 rows are synthetic. The demo runs offline.
+
+| Question | Work sample | What you can check |
+|---|---|---|
+| Which listings need a label decision? | [Review queue walkthrough](projects/review-scope.md) | Trace six conflicting rows through two queues and reproduce the counts. |
+| Can an average hide a loss? | [Stock and payment decisions](projects/synthetic-decisions.md) | Change the demand mix or cost of a wrong match. |
+| Can a workflow flag give away the answer? | [Agreement audit](projects/catalogue-agreement-audit.md) | Compare raw agreement and chance-adjusted agreement on 12 items. |
+
+**For a catalogue pilot**, a useful starting point is a fictional CSV showing your column layout and a written rule for exceptions. Please keep customer information, credentials and private files out of public issues.
+
+## Applied AI and data quality — working demonstrations
+
+**[When a better average hides a worse decision](projects/synthetic-decisions.md)** · 12 December 2026
+Two simulated business cases explore how a change in demand mix or error costs can reverse a decision. Includes summary data and reproducible calculations.
+
+**[Why review status can give away the answer](projects/catalogue-agreement-audit.md)** · 12 December 2026
+A reproducible analysis of 12 synthetic items finds 75% label agreement (κ = 0.6842). All three disagreements already carry a review flag. The note includes a runnable calculation and a proposal for a blinded test.
+
+- [Catalogue Label Quality Assurance](projects/catalog_label_qa.py): rule-based Python example for detecting annotation disagreement, invalid categories and duplicate SKUs in a fictional e-commerce catalogue. The built-in test reports 8 assertions. The 12 synthetic records include 3 intentional disagreements for human review.
+- [Version 2 CSV audit](projects/catalog_label_qa_v2.py): imports a catalogue CSV and produces a JSON summary and CSV review queue. The self-test reports 8 original assertions plus 8 additional CSV/report checks. These are overlapping test sets, not 24 independent observations. No client work or trained classifier is claimed.
+- [Version 3 public review candidate](projects/catalog_label_qa_v3.py) — published 11 December 2026. The AI-assisted revision adds strict CSV parsing and a nonzero exit for empty input or reported validation errors. [Release evidence](projects/catalog_label_qa_v3_evidence.md) records 16 built-in checks and 19 synthetic CLI regression cases; [public regression runner](projects/catalog_label_qa_v3_tests.py) permits reproducibility. These are development tests, not independent validation, label accuracy, certification, or client outcomes.
+
+```bash
+python3 -I projects/review_scope.py
+python3 projects/catalog_label_qa.py --self-test
+python3 projects/catalog_label_qa_v2.py --self-test
+python3 projects/catalog_label_qa_v3.py --self-test
+python3 projects/catalog_label_qa_v3_tests.py
+```
+
+Required CSV columns: `sku`, `title`, `label_a`, `label_b`, `status`. Use only authorized input; report directories must not already exist. A successful process exit is not sufficient proof that a catalogue is valid: inspect validation errors and review flags. V3 rejects empty inputs and reported validation errors with a nonzero exit. SKU case sensitivity and Unicode identity semantics remain subject to review.
+
+**What the workflow covers.** The [manual workflow](.github/workflows/qa-verify.yml) calls the original and V2 self-tests plus a supplementary V2 fixture script. It does not invoke V3 or its regression runner. Check [Actions history](https://github.com/rashikm81-hue/rashikm81-hue/actions) against the exact commit before citing a result. V3 evidence here comes from the linked local release checks. Hosted test runs alone cannot establish independent review.
+
+## Open review — NEXUS বাংলা
+
+- [Independent reviewer call](https://github.com/rashikm81-hue/rashikm81-hue/issues/1): three distinct reviewer roles sought; 100 AI-authored development fixtures are not the proposed independently authored held-out set.
+- [Public source registry nominations](https://github.com/rashikm81-hue/rashikm81-hue/issues/2): link-only nominations are subject to provenance and rights review before reuse.
+
+Review status on 14 December 2026 — no comments were visible on either issue. The linked examples have no documented independent sign-off in these threads.
 
 ## Documented selections, milestones & participation
 
@@ -47,32 +94,8 @@ Source-supported summaries; original letters and certificate photographs are ret
 
 I’m learning Git, GitHub and Linux to document project decisions and track how my work changes over time.
 
-## Applied AI and data quality — working demonstrations
+## Evidence boundaries
 
-**[When a better average hides a worse decision](projects/synthetic-decisions.md)** · 12 December 2026  
-Two simulated business cases explore how a change in demand mix or error costs can reverse a decision. Includes summary data and reproducible calculations.
-
-**[Why review status can give away the answer](projects/catalogue-agreement-audit.md)** · 12 December 2026  
-A reproducible analysis of 12 synthetic items finds 75% label agreement (κ = 0.6842). All three disagreements already carry a review flag. The note includes a runnable calculation and a proposal for a blinded test.
-
-- [Catalogue Label Quality Assurance](projects/catalog_label_qa.py): rule-based Python example for detecting annotation disagreement, invalid categories and duplicate SKUs in a fictional e-commerce catalogue. The built-in test reports 8 assertions. The 12 synthetic records include 3 intentional disagreements for human review.
-- [Version 2 CSV audit](projects/catalog_label_qa_v2.py): imports a catalogue CSV and produces a JSON summary and CSV review queue. The self-test reports 8 original assertions plus 8 additional CSV/report checks. These are overlapping test sets, not 24 independent observations. No client work or trained classifier is claimed.
-- [Version 3 public review candidate](projects/catalog_label_qa_v3.py) — published 11 December 2026. The AI-assisted revision adds strict CSV parsing and a nonzero exit for empty input or reported validation errors. [Release evidence](projects/catalog_label_qa_v3_evidence.md) records 16 built-in checks and 19 synthetic CLI regression cases; [public regression runner](projects/catalog_label_qa_v3_tests.py) permits reproducibility. These are development tests, not independent validation, label accuracy, certification, or client outcomes.
-
-```bash
-python3 projects/catalog_label_qa.py --self-test
-python3 projects/catalog_label_qa_v2.py --self-test
-python3 projects/catalog_label_qa_v3.py --self-test
-python3 projects/catalog_label_qa_v3_tests.py
-```
-
-Required CSV columns: `sku`, `title`, `label_a`, `label_b`, `status`. Use only authorized input; report directories must not already exist. A successful process exit is not sufficient proof that a catalogue is valid: inspect validation errors and review flags. V3 rejects empty inputs and reported validation errors with a nonzero exit. SKU case sensitivity and Unicode identity semantics remain subject to review. Public CI evidence is pending until an actual successful run is linked.
-
-## Open review — NEXUS বাংলা
-
-- [Independent reviewer call](https://github.com/rashikm81-hue/rashikm81-hue/issues/1): three distinct reviewer roles sought; 100 AI-authored development fixtures are not the proposed independently authored held-out set.
-- [Public source registry nominations](https://github.com/rashikm81-hue/rashikm81-hue/issues/2): link-only nominations are subject to provenance and rights review before reuse.
-
-As of 10 December 2026, no independent signed-off reviews or nomination comments were found in these two threads. This is an independent student-led initiative, not an official OpenAI programme or partnership.
+The original historical records remain private. This index does not authenticate their issuers. The external APEX portfolio link remains on hold pending a public claim review.
 
 **AI assistance disclosure:** OpenAI ChatGPT assisted the portfolio wording and software-development work. Human authorship, independent review, credential verification and commercial acceptance must be documented separately.
