@@ -6,6 +6,10 @@ I’m a BBA student at Sonargaon University in Dhaka, Bangladesh. My professiona
 
 I use small, reproducible examples to show how I would check a catalogue, prioritize a review queue and explain a business decision. My student status and work experience are self-reported. These public examples use fictional records.
 
+## Free learning resource / বিনামূল্যে শেখার উপকরণ
+
+**[খোলা খাতা · Open Math](open-math/)** — Practise arithmetic in Bangla or English, including everyday change in taka. The offline tool needs no account. [Open the 96-question printable booklet and answer keys](open-math/Math-Book.pdf).
+
 ## Start here
 
 **[Download the interactive demo · English / বাংলা](https://github.com/rashikm81-hue/rashikm81-hue/raw/refs/heads/main/Portfolio.html)** · [View the HTML source](Portfolio.html)

@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="bn"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#103e39">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>খোলা খাতা · Open Math</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142f2b;background:#f7f5ec;font:17px/1.6 system-ui,"Noto Sans Bengali",sans-serif}
+main,header,footer{width:min(94%,910px);margin:auto}header,.row,nav,.bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+header,.bar{justify-content:space-between}header{padding:20px 0}strong.logo{font-size:22px;letter-spacing:-.5px}button,input,select{font:inherit;color:inherit;min-width:0;min-height:46px;padding:8px 14px;border-radius:12px;border:1px solid #b9c9c1;background:#fff}
+button,select{cursor:pointer}button:hover{border-color:#107556}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d8791b;outline-offset:2px}
+.hero{background:#103e39;color:#fffef9;border-radius:22px;padding:24px;position:relative;overflow:hidden}
+h1{font-size:clamp(26px,4vw,37px);line-height:1.4;margin:0 0 6px}.hero p{margin:0;color:#d4ece1;font-size:16px}
+.hero svg{float:right;width:110px;margin:0 0 4px 10px}small,footer{font-size:14px}#choices{display:grid;grid-template-columns:1.3fr 1fr 1fr auto;gap:12px;margin:18px 0;align-items:end}
+label{min-width:0;font-size:15px;font-weight:600}select,#seed{display:block;width:100%;margin-top:3px;font-size:17px;font-weight:400}
+.go{color:white;background:#126548;border:1px solid #126548;font-weight:bold}.sun{background:#ffdb76;border-color:#ffdb76;font-weight:bold}
+nav{margin-top:14px;gap:6px}nav button{padding:8px 12px;font-size:15px}#sheetName{margin:0;font-size:20px}
+#list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}article{padding:16px;border-radius:16px;background:white;border:1px solid #d9dfd8;min-width:0}
+article b{color:#106452;font-size:14px}article .q{margin:6px 0 14px;font-size:24px;font-weight:650;line-height:1.6}article .money{font-size:18px}
+article input{width:0;flex:1;background:#fafbf7;font-size:21px}article button{font-size:15px}article p{margin:8px 0 0;font-size:15px;overflow-wrap:anywhere}article p:empty{display:none}
+.good{border-color:#289367;background:#f2fcf5}.retry{border-color:#c18725}.retry .reply{color:#883b09}.good .reply{color:#11623d}
+progress{height:10px;width:100%;accent-color:#15714e}#score{font-weight:650}footer{padding:18px 0 32px;color:#45605a}#message{color:#9c3506;font-weight:600}
+[hidden]{display:none!important}#keyarea{margin:20px 0;padding:16px;background:white;border-radius:14px}#keyarea p{margin:5px 0}
+@media(max-width:680px){#choices{grid-template-columns:1fr 1fr;gap:8px}#list{grid-template-columns:1fr}.hero{padding:17px}.hero svg{width:67px}header{padding:12px 0}nav button{flex:auto}#choices button{padding:8px 6px}article{padding:14px}}
+@page{size:A4;margin:13mm}
+@media print{body{background:white;color:black;font-size:12pt}main,header,footer{width:100%}header{padding:0 0 4mm}.hero,button,nav,#choices,#message,.reply,.hint,progress,#score,#bottom,#privacy,.row.actions{display:none!important}
+#list{display:grid;grid-template-columns:1fr 1fr;gap:3mm}article,article.good,article.retry{background:white;border:1px solid #999;border-radius:2mm;height:45mm;break-inside:avoid;padding:3mm}article .q,article .money{font-size:14pt;margin:1mm 0;line-height:1.35}
+article input{display:none}article .row:after{content:'=   __________________';white-space:pre}body.answers #list{display:none}body:not(.answers) #keyarea{display:none}body.answers #keyarea{display:block!important}footer{padding:3mm 0}}
+</style></head><body>
+<header><strong class="logo">খোলা খাতা <small> / Open Math</small></strong><button id="lang" lang="en">English</button></header>
+<main>
+<div class="hero"><svg viewBox="0 0 100 90" aria-hidden="true"><g fill="none" stroke="#c4e7ca" stroke-width="3" stroke-linecap="round"><path d="M6 13V76M94 13V76M6 23H94M6 44H94M6 65H94"/></g><g fill="#ffdb76"><circle cx="18" cy="23" r="8"/><circle cx="36" cy="23" r="8"/><circle cx="83" cy="44" r="8"/><circle cx="65" cy="44" r="8"/><circle cx="47" cy="44" r="8"/></g><g fill="#fa967d"><circle cx="18" cy="65" r="8"/><circle cx="36" cy="65" r="8"/><circle cx="54" cy="65" r="8"/><circle cx="72" cy="65" r="8"/></g></svg>
+<h1 id="title"></h1><p id="intro"></p></div>
+<div id="choices">
+<label><span id="topicLabel"></span><select id="topic"></select></label>
+<label><span id="levelLabel"></span><select id="level"></select></label>
+<label><span id="numberLabel"></span><input type="text" inputmode="numeric" autocomplete="off" id="seed" value="1"></label>
+<button class="go" id="start"></button></div>
+<p id="message" role="alert"></p>
+<div class="bar"><h2 id="sheetName"></h2><span aria-live="polite" id="score"></span></div>
+<progress max="8" value="0" aria-label="Progress"></progress>
+<div id="list"></div>
+<div class="row" id="bottom"><button class="go" id="mark"></button><button class="sun" id="retry"></button><button id="next"></button></div>
+<nav><button id="print"></button><button id="key"></button><button id="keyprint"></button></nav>
+<div id="keyarea" hidden></div>
+</main><footer><span id="privacy"></span><br>Rashik Mosaddek · Dhaka · MIT · Open Math 1.0</footer>
+<script>
+'use strict';
+// Pure functions shared by practice, printing and the optional verification script.
+const digits='০১২৩৪৫৬৭৮৯';
+function parseNum(text){
+ const normalized=String(text).trim().replace(/[০-৯]/g,c=>String(digits.indexOf(c)));
+ return /^\d{1,6}$/.test(normalized)?Number(normalized):null;
+}
+function problems(topic,level,seed){
+ let state=seed+10000*(topic+6*level);
+ function random(n){state=(Math.imul(state,1664525)+1013904223)>>>0;return Math.floor(state*n/4294967296)}
+ const cap=[10,50,100][level],table=[5,10,12][level],rows=[],seen=new Set();
+ for(let i=0;rows.length<8&&i<1000;i++){
+  const kind=topic===5?rows.length%5:topic;
+  let a,b,result;
+  if(kind===0){a=1+random(cap-1);b=1+random(cap-a);result=a+b}
+  if(kind===1){a=1+random(cap);b=1+random(a);result=a-b}
+  if(kind===2){a=1+random(table);b=1+random(table);result=a*b}
+  if(kind===3){b=1+random(table);result=1+random(table);a=b*result}
+  if(kind===4){a=[[10,20],[50,100],[200,500]][level][random(2)];b=1+random(a-1);result=a-b}
+  const id=[kind,a,b].join('/');
+  if(!seen.has(id)){seen.add(id);rows.push({kind,a,b,result})}
+ }
+ if(rows.length!==8)throw Error('Generation failed');
+ return rows;
+}
+// Interface
+const $=id=>document.getElementById(id);
+let en=false,topic=0,level=0,seed=1,rows=problems(0,0,1),answers=rows.map(()=>''),checked=new Set(),hints=new Set();
+const tr=(bn,eng)=>en?eng:bn,num=n=>en?String(n):String(n).replace(/[0-9]/g,x=>digits[x]);
+const topics=()=>tr(['যোগ','বিয়োগ','গুণ','ভাগ','টাকা ফেরত','মিশ্র'],['Addition','Subtraction','Multiplication','Division','Change','Mixed']);
+const levels=()=>tr(['সহজ','মাঝারি','চ্যালেঞ্জ'],['Easy','Medium','Challenge']);
+function expression(r){
+ const a=num(r.a),b=num(r.b);
+ return r.kind===4?tr(a+' টাকা দিলে '+b+' টাকার জিনিস কিনে কত টাকা ফেরত পাবে?','You pay Tk '+a+' for an item costing Tk '+b+'. How much change do you get?'):a+' '+['+','−','×','÷'][r.kind]+' '+b;
+}
+function hint(r){
+ const a=num(r.a),b=num(r.b);
+ return [tr(a+' থেকে শুরু করে আরও '+b+' ঘর এগোও।','Start at '+a+' and count forward '+b+' steps.'),tr(b+' থেকে '+a+' পর্যন্ত কত ধাপ?','Count up from '+b+' to '+a+'.'),tr(a+'টি দলে প্রতিটিতে '+b+'টি করে ধরো।','Draw '+a+' groups with '+b+' dots each.'),tr(b+' দিয়ে কত গুণ করলে '+a+' হবে?','What number times '+b+' gives '+a+'?'),tr('দাম আর ফেরত যোগ করলে '+a+' টাকা হবে।','The price plus the change must equal Tk '+a+'.')][r.kind];
+}
+function node(tag,text,cls){const el=document.createElement(tag);el.textContent=text;if(cls)el.className=cls;return el}
+function fill(id,values,active){$(id).textContent='';values.forEach((v,i)=>$(id).add(new Option(v,String(i))));$(id).value=String(active)}
+function correct(i){return parseNum(answers[i])===rows[i].result}
+function progress(){
+ const n=rows.filter((_,i)=>checked.has(i)&&correct(i)).length;
+ document.querySelector('progress').value=n;
+ $('score').textContent=n===8?tr('দারুণ! সবগুলো ঠিক।','Great! All correct.'):tr('সঠিক '+num(n)+' / ৮',n+' / 8 correct');
+}
+function feedback(i){
+ const card=$('item'+i),reply=$('reply'+i),done=checked.has(i);
+ card.className=done?(correct(i)?'good':'retry'):'';
+ reply.textContent=!done?'':correct(i)?tr('✓ ঠিক হয়েছে','✓ Correct'):parseNum(answers[i])===null?tr('একটি পূর্ণ সংখ্যা লেখো।','Enter a whole number.'):tr('আরেকবার চেষ্টা করো।','Try again.');
+ progress()
+}
+function draw(){
+ document.documentElement.lang=en?'en':'bn';$('lang').lang=en?'bn':'en';
+ const labels={lang:['English','বাংলা'],title:['হিসাব করি একসাথে','Let’s do the maths'],intro:['৮টি অঙ্ক। বাংলা বা ইংরেজি সংখ্যায় লেখো। একই বিষয়, ধাপ ও সেট নম্বরে সবাই একই অঙ্ক পাবে।','Eight questions. Use Bangla or English digits. Match the topic, level and set number to practise together.'],topicLabel:['বিষয়','Topic'],levelLabel:['ধাপ','Level'],numberLabel:['সেট ১–৯৯৯৯','Set 1–9999'],start:['শুরু করি','Start set'],mark:['উত্তর মিলাই','Check answers'],retry:['বাকি অঙ্কে যাই','First unfinished'],next:['পরের সেট','Next set'],print:['প্রশ্ন ছাপাই','Print questions'],key:['উত্তর দেখি','Show key'],keyprint:['উত্তর ছাপাই','Print key'],privacy:['নাম লাগে না। উত্তর কোথাও পাঠানো হয় না। পেজ বন্ধ বা রিফ্রেশ করলে উত্তর মুছে যাবে। ছাপার আগে প্রিভিউ দেখুন।','No names or uploads. Answers disappear on refresh or close. Check print preview before printing.']};
+ for(const id of Object.keys(labels))$(id).textContent=labels[id][+en];
+ fill('topic',topics(),topic);fill('level',levels(),level);$('seed').value=num(seed);
+ $('sheetName').textContent=[topics()[topic],levels()[level],tr('সেট ','Set ')+num(seed)].join(' · ');
+ $('message').textContent='';$('list').textContent='';$('keyarea').hidden=true;$('keyarea').textContent='';
+ $('keyarea').append(node('h2',tr('উত্তরপত্র','Answer key')));
+ rows.forEach((r,i)=>{
+  const card=node('article',''),q=node('div',expression(r),'q'+(r.kind===4?' money':'')),line=node('div','','row'),inp=node('input',''),tip=node('button',tr('ইঙ্গিত','Hint')),msg=node('p','','reply'),help=node('p',hint(r),'hint');
+  card.id='item'+i;inp.id='answer'+i;inp.inputMode='numeric';inp.autocomplete='off';inp.value=answers[i];inp.placeholder='?';inp.setAttribute('aria-label',num(i+1)+'. '+expression(r));msg.id='reply'+i;msg.setAttribute('aria-live','polite');help.hidden=!hints.has(i);help.id='tip'+i;tip.setAttribute('aria-controls',help.id);tip.setAttribute('aria-expanded',String(!help.hidden));
+  inp.setAttribute('aria-describedby',msg.id+' '+help.id);
+  inp.oninput=()=>{answers[i]=inp.value;checked.delete(i);feedback(i)};
+  inp.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();checked.add(i);feedback(i);if(correct(i)&&i<7)$('answer'+(i+1)).focus()}};
+  tip.onclick=()=>{help.hidden=!help.hidden;if(help.hidden)hints.delete(i);else hints.add(i);tip.setAttribute('aria-expanded',String(!help.hidden))};
+  line.append(inp,tip);card.append(node('b',tr('অঙ্ক ','Question ')+num(i+1)),q,line,help,msg);$('list').append(card);
+  $('keyarea').append(node('p',num(i+1)+'.  '+num(r.a)+' '+['+','−','×','÷','−'][r.kind]+' '+num(r.b)+' = '+num(r.result)+(r.kind===4?tr(' টাকা',' taka'):'')));
+  feedback(i);
+ });
+}
+function change(t,l,s){
+ if(s===null||s<1||s>9999){$('message').textContent=tr('১ থেকে ৯৯৯৯ পর্যন্ত একটি সেট নম্বর লেখো।','Use a set number from 1 to 9999.');$('seed').focus();return}
+ if(t===topic&&l===level&&s===seed){draw();$('answer0').focus();return}
+ if(answers.some(x=>x.trim())&&!confirm(tr('সেট বদলালে আগের উত্তর মুছে যাবে। বদলাবে?','Changing sets clears these answers. Continue?'))){draw();return}
+ topic=t;level=l;seed=s;rows=problems(t,l,s);checked.clear();hints.clear();answers=rows.map(()=>'');draw();$('answer0').focus()
+}
+$('start').onclick=()=>change(Number($('topic').value),Number($('level').value),parseNum($('seed').value));
+$('next').onclick=()=>change(topic,level,seed%9999+1);
+$('lang').onclick=()=>{en=!en;draw()};
+$('mark').onclick=()=>{rows.forEach((r,i)=>{checked.add(i);feedback(i)});const j=rows.findIndex((r,i)=>!correct(i));if(j>=0)$('answer'+j).focus()};
+$('retry').onclick=()=>{const j=rows.findIndex((r,i)=>!checked.has(i)||!correct(i));if(j>=0)$('answer'+j).focus();else $('score').scrollIntoView()};
+$('key').onclick=()=>{const area=$('keyarea');area.hidden=!area.hidden;$('key').textContent=area.hidden?tr('উত্তর দেখি','Show key'):tr('উত্তর লুকাই','Hide key');if(!area.hidden)area.scrollIntoView()};
+$('print').onclick=()=>{document.body.classList.remove('answers');window.print()};
+$('keyprint').onclick=()=>{document.body.classList.add('answers');window.print()};
+window.addEventListener('afterprint',()=>document.body.classList.remove('answers'));
+draw();
+</script></body><!--
+MIT License
+
+Copyright (c) 2026 Rashik Mosaddek
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+</html>
