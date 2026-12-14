@@ -2,15 +2,23 @@
 
 **Business operations · E-commerce data quality · Dhaka, Bangladesh**
 
-I’m a BBA student at Sonargaon University in Dhaka, Bangladesh. My professional interests are business operations, project coordination, e-commerce data quality and process documentation.
+I build offline learning tools in Bangla and English and write about practical decisions in e-commerce. I’m a BBA student at Sonargaon University in Dhaka.
 
 I use small, reproducible examples to show how I would check a catalogue, prioritize a review queue and explain a business decision. My student status and work experience are self-reported. These public examples use fictional records.
 
-## Free learning resource / বিনামূল্যে শেখার উপকরণ
+## RM Youth Lab · তুমি হলে কী করতে?
+
+**২০টি চাবির রিংয়ের প্রতিটিতে ২০ টাকা ছাড় দিলে মোট লাভ কত কমবে?** আগে আন্দাজ করো, তারপর দাম বদলে দেখো। বন্ধুর সঙ্গে আরও দুটো সিদ্ধান্ত নাও। কোন পণ্যের তথ্য আবার যাচাই করবে? কেউ অনুমতি ফিরিয়ে নিলে এআই কীভাবে উত্তর দেবে?
+
+[শিক্ষার্থীর অনুশীলন ও শিক্ষকের উত্তরপত্র · PDF](youth-lab/RM-Lab.pdf) · [অফলাইন অনুশীলন ডাউনলোড](https://github.com/rashikm81-hue/rashikm81-hue/raw/refs/heads/main/youth-lab/RM-Lab.html) · [Source](youth-lab/RM-Lab.html)
+
+A 15-minute activity in Bangla for pairs. Print page 1 for students and keep page 2 for discussion. Or open the downloaded HTML in a browser to try different prices. No sign-in or student data required.
+
+## Open Math · খোলা খাতা
 
 **[খোলা খাতা · Open Math](open-math/)** — Practise arithmetic in Bangla or English, including everyday change in taka. The offline tool needs no account. [Open the 96-question printable booklet and answer keys](open-math/Math-Book.pdf).
 
-## Start here
+## Catalogue review demo
 
 **[Download the interactive demo · English / বাংলা](https://github.com/rashikm81-hue/rashikm81-hue/raw/refs/heads/main/Portfolio.html)** · [View the HTML source](Portfolio.html)
 
