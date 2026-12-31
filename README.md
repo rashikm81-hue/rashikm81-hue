@@ -1,8 +1,10 @@
 # Rashik Rubab Mosaddek
 
-**Business operations · Venture development · E-commerce data quality · Bangladesh**
+[<img src="https://rashik-mosaddek-portfolio.brawnyporpoise6.chatgpt.site/rashik-profile.webp" alt="Rashik Rubab Mosaddek" width="180">](https://rashik-mosaddek-portfolio.brawnyporpoise6.chatgpt.site/)
 
-I am Rashik Rubab Mosaddek, also known as Rashik Mosaddek, based in Dhaka, Bangladesh. My work focuses on practical business operations, catalogue data quality, venture development and digital tools for small businesses. I am pursuing a BBA in HRM at Sonargaon University.
+**Director, The Little Gym Bangladesh · Youth Entrepreneur**
+
+I am Rashik Rubab Mosaddek, also known as Rashik Mosaddek, based in Dhaka, Bangladesh. I describe my professional role as Director of The Little Gym Bangladesh and focus on business operations, venture development, catalogue data quality and practical digital tools for small businesses. I am pursuing a BBA in HRM at Sonargaon University. The director role is self-reported; formal appointment and equity records have not been independently verified here.
 
 **[Rashik Mosaddek — Professional Portfolio](https://rashik-mosaddek-portfolio.brawnyporpoise6.chatgpt.site/)** · [AMI 16 seller guide](https://rashik-mosaddek-portfolio.brawnyporpoise6.chatgpt.site/ami-16/) · [GitHub project evidence](#applied-ai-and-data-quality--working-demonstrations)
 
