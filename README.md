@@ -1,10 +1,12 @@
 # Rashik Rubab Mosaddek
 
-**Business operations · E-commerce data quality · Dhaka, Bangladesh**
+**Business operations · Venture development · E-commerce data quality · Bangladesh**
 
-I build offline learning tools in Bangla and English and write about practical decisions in e-commerce. I’m a BBA student at Sonargaon University in Dhaka.
+I am Rashik Rubab Mosaddek, also known as Rashik Mosaddek, based in Dhaka, Bangladesh. My work focuses on practical business operations, catalogue data quality, venture development and digital tools for small businesses. I am pursuing a BBA in HRM at Sonargaon University.
 
-I use small, reproducible examples to show how I would check a catalogue, prioritize a review queue and explain a business decision. My student status and work experience are self-reported. These public examples use fictional records.
+**[Rashik Mosaddek — Professional Portfolio](https://rashik-mosaddek-portfolio.brawnyporpoise6.chatgpt.site/)** · [AMI 16 seller guide](https://rashik-mosaddek-portfolio.brawnyporpoise6.chatgpt.site/ami-16/) · [GitHub project evidence](#applied-ai-and-data-quality--working-demonstrations)
+
+I build offline learning tools in Bangla and English and use small, reproducible examples to show how I would check a catalogue, prioritize a review queue and explain a business decision. My student status and work experience are self-reported. These public examples use fictional records.
 
 ## [RM Legacy · হাতবদল](legacy/)
 
