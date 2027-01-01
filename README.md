@@ -30,6 +30,16 @@ A 15-minute activity in Bangla for pairs. Print page 1 for students and keep pag
 
 **[খোলা খাতা · Open Math](open-math/)** — Practise arithmetic in Bangla or English, including everyday change in taka. The offline tool needs no account. [Open the 96-question printable booklet and answer keys](open-math/Math-Book.pdf).
 
+## International catalogue pilot · AMI 16
+
+**US$49 for a five-listing review.** For small e-commerce retailers, I review the information buyers rely on: product titles, category labels, option names, measurements, variant consistency and missing or conflicting specifications.
+
+- Deliverable: a spreadsheet of original fields, proposed corrections, reasons and facts requiring seller confirmation.
+- No store administrator access is required; public product URLs or a seller-authorized sample CSV are sufficient for scoping.
+- Scope, payment method and delivery date are agreed before paid work begins. This is a service offer, not an income or conversion guarantee.
+
+[View my professional portfolio and AMI 16 seller guide](https://rashik-mosaddek-portfolio.brawnyporpoise6.chatgpt.site/ami-16/) · [Check the reproducible QA code](projects/catalog_label_qa_v3.py) · [Review its synthetic test evidence](projects/catalog_label_qa_v3_evidence.md).
+
 ## Catalogue review demo
 
 **[Download the interactive demo · English / বাংলা](https://github.com/rashikm81-hue/rashikm81-hue/raw/refs/heads/main/Portfolio.html)** · [View the HTML source](Portfolio.html)
